@@ -4201,7 +4201,7 @@ crypto:
         name8:          cryptoname # "~2026, Part~VIII"
         name9:          cryptoname # "~2026, Part~IX"
         name10:         cryptoname # "~2026, Part~X"
-        ed:             "Nadia Heninger and Mike Rosulek:"
+        ed:             "Nadia Heninger and Mike Rosulek"
         vol1:           "16800"
         vol2:           "16801"
         vol3:           "16802"
